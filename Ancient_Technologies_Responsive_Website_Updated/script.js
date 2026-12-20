@@ -19,5 +19,5 @@ document.getElementById('quote-form').addEventListener('submit', event => {
     '\\nEmail: ' + data.get('email') + '\\nService: ' + data.get('service') +
     '\\nProject details: ' + data.get('message')
   );
-  window.location.href = 'mailto:ancientechcoltd@gmail.com?subject=' + subject + '&body=' + body;
+  window.location.href = 'mailto:ancienttechcoltd@gmail.com?subject=' + subject + '&body=' + body;
 });
